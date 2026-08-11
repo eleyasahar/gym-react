@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 
 const galleryItems = [
-  { id: 1, category: 'Equipment', title: 'Premium Lifting Racks', img: 'https://images.unsplash.com/photo-1540206276907-fbe0c50b63c6?auto=format&fit=crop&w=400&q=80' },
+  { id: 1, category: 'Equipment', title: 'Premium Lifting Racks', img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsJ2wt8f7Rc8sF8b10sq5CD-JgvHuZyBzwcaHvNYw3GQ&s=10' },
   { id: 2, category: 'Classes', title: 'HIIT Circuit Training', img: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=400&q=80' },
-  { id: 3, category: 'Equipment', title: 'Cardio Arena', img: 'https://images.unsplash.com/photo-1571731956622-9a34270e477d?auto=format&fit=crop&w=400&q=80' },
+  { id: 3, category: 'Equipment', title: 'Cardio Arena', img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ZlKsHYrGLj5OcFKPf--jAwBw7j7V1cNbs7Dh1XPT9Q&s=10' },
   { id: 4, category: 'Classes', title: 'Power Yoga Sessions', img: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=400&q=80' }
 ];
 
